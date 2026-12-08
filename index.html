@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANWAR HUB — your digital marketplace for subscriptions, social media services and digital products.">
+  <title>ANWAR HUB | Your Digital Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement">
+    <p>✨ Your trusted digital marketplace — simple, secure, and fast.</p>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="ANWAR HUB home">
+        <span class="brand-mark">A</span>
+        <span>ANWAR<span class="brand-accent">HUB</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" id="searchFocus" aria-label="Focus search"><i data-lucide="search"></i></button>
+        <a class="cart-button" href="#products"><i data-lucide="shopping-bag"></i><span>Explore products</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> THE DIGITAL MARKETPLACE</span>
+        <h1>Everything digital.<br><span>All in one hub.</span></h1>
+        <p class="hero-description">Discover digital subscriptions, social media services, and tools that help you create, grow, and do more.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">Explore products <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-light" href="#how-it-works">How it works</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatar-stack" aria-hidden="true"><span>H</span><span>A</span><span>M</span><span>+</span></div>
+          <div><strong>Made for your digital life</strong><small>Discover services in one place</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img
+          class="hero-photo"
+          src="assets/images/anwar-hub-hero.png"
+          alt="ANWAR HUB founder seated in a modern auditorium"
+        >
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner">
+        <span>DISCOVER YOUR NEXT DIGITAL ESSENTIAL</span>
+        <div><i data-lucide="shield-check"></i> Clear product information</div>
+        <div><i data-lucide="message-circle"></i> Direct customer support</div>
+        <div><i data-lucide="zap"></i> Simple ordering</div>
+      </div>
+    </section>
+
+
+
+    <section class="section container categories-section" id="categories">
+      <div class="categories-panel">
+        <div class="categories-intro">
+          <span class="eyebrow">FIND WHAT YOU NEED</span>
+          <h2><i data-lucide="layout-grid"></i> Explore our <span>categories</span></h2>
+          <p>Browse through our wide range of digital products and services.</p>
+          <a class="category-view-all" href="#products">View all products <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-purple" href="#products" data-category-link="subscriptions"><div class="category-image"><img src="assets/images/streaming.svg" alt="Streaming entertainment category"><span class="category-image-icon"><i data-lucide="tv"></i></span></div><span class="category-name"><i data-lucide="monitor-play"></i><b>Streaming</b></span></a>
+          <a class="category-card category-green" href="#products" data-category-link="subscriptions"><div class="category-image"><img src="assets/images/ai-tools.svg" alt="AI tools category"><span class="category-image-icon"><i data-lucide="brain-circuit"></i></span></div><span class="category-name"><i data-lucide="cpu"></i><b>AI Tools</b></span></a>
+          <a class="category-card category-orange" href="#products" data-category-link="software"><div class="category-image"><img src="assets/images/design-tools.svg" alt="Design tools category"><span class="category-image-icon"><i data-lucide="palette"></i></span></div><span class="category-name"><i data-lucide="palette"></i><b>Design Tools</b></span></a>
+          <a class="category-card category-blue" href="#products" data-category-link="social"><div class="category-image"><img src="assets/images/social-media.svg" alt="Social media category"><span class="category-image-icon"><i data-lucide="share-2"></i></span></div><span class="category-name"><i data-lucide="layers"></i><b>Social Media</b></span></a>
+          <a class="category-card category-gold" href="#products" data-category-link="software"><div class="category-image"><img src="assets/images/productivity.svg" alt="Productivity tools category"><span class="category-image-icon"><i data-lucide="briefcase-business"></i></span></div><span class="category-name"><i data-lucide="briefcase-business"></i><b>Productivity</b></span></a>
+          <a class="category-card category-lilac" href="#products" data-category-link="social"><div class="category-image"><img src="assets/images/verified-accounts.svg" alt="Verified accounts category"><span class="category-image-icon"><i data-lucide="badge-check"></i></span></div><span class="category-name"><i data-lucide="user-round-check"></i><b>Verified Accounts</b></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Popular <span>products</span></h2></div>
+          <p>Explore some of the digital essentials<br class="desktop-only"> available at ANWAR HUB.</p>
+        </div>
+        <div class="product-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter products">
+            <button class="filter-tab active" data-filter="all">All products</button>
+            <button class="filter-tab" data-filter="subscriptions">Subscriptions</button>
+            <button class="filter-tab" data-filter="social">Social media</button>
+            <button class="filter-tab" data-filter="software">Software</button>
+          </div>
+          <label class="search-box"><i data-lucide="search"></i><input id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"></label>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="subscriptions" data-name="netflix premium">
+            <div class="product-visual product-netflix"><span class="product-tag">POPULAR</span><span class="brand-word netflix-word">N</span></div>
+            <div class="product-info"><div class="product-type">ENTERTAINMENT</div><h3>Netflix Premium</h3><p>Movies, series and entertainment.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="Netflix Premium" aria-label="Order Netflix Premium"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <article class="product-card" data-category="subscriptions" data-name="spotify premium">
+            <div class="product-visual product-spotify"><span class="product-tag">POPULAR</span><span class="brand-word spotify-word">◉</span></div>
+            <div class="product-info"><div class="product-type">MUSIC</div><h3>Spotify Premium</h3><p>Music, offline listening and no ads.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="Spotify Premium" aria-label="Order Spotify Premium"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <article class="product-card" data-category="subscriptions" data-name="youtube premium">
+            <div class="product-visual product-youtube"><span class="brand-word youtube-word"><i data-lucide="play"></i></span></div>
+            <div class="product-info"><div class="product-type">ENTERTAINMENT</div><h3>YouTube Premium</h3><p>Ad-free videos and background play.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="YouTube Premium" aria-label="Order YouTube Premium"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <article class="product-card" data-category="subscriptions" data-name="chatgpt plus">
+            <div class="product-visual product-chatgpt"><span class="brand-word chatgpt-word"><i data-lucide="brain-circuit"></i></span></div>
+            <div class="product-info"><div class="product-type">AI TOOLS</div><h3>ChatGPT Plus</h3><p>AI assistance and advanced features.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="ChatGPT Plus" aria-label="Order ChatGPT Plus"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <article class="product-card" data-category="software" data-name="adobe creative cloud">
+            <div class="product-visual product-adobe"><span class="brand-word adobe-word">A</span></div>
+            <div class="product-info"><div class="product-type">CREATIVE SOFTWARE</div><h3>Adobe Creative Cloud</h3><p>Creative apps for design and video.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="Adobe Creative Cloud" aria-label="Order Adobe Creative Cloud"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <article class="product-card" data-category="software" data-name="canva pro">
+            <div class="product-visual product-canva"><span class="brand-word canva-word">Canva</span></div>
+            <div class="product-info"><div class="product-type">DESIGN TOOL</div><h3>Canva Pro</h3><p>Design templates and premium tools.</p><div class="product-bottom"><strong>Contact for price</strong><button class="order-button" data-product="Canva Pro" aria-label="Order Canva Pro"><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+        </div>
+        <p class="empty-state" id="emptyState" hidden>No products found. Try another search.</p>
+        <p class="demo-note"><i data-lucide="info"></i> Sample product cards — replace names, descriptions and prices with your actual catalogue.</p>
+      </div>
+    </section>
+
+
+
+    <section class="section why-section" id="how-it-works">
+      <div class="container why-layout">
+        <div class="why-copy"><span class="eyebrow">A BETTER WAY TO SHOP</span><h2>Digital shopping,<br><span>made simple.</span></h2><p>We make it easier to discover what you need and connect with our team to complete your order.</p><a class="button button-primary" href="#products">Find what you need <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="steps">
+          <div class="step"><span class="step-number">01</span><div class="step-icon"><i data-lucide="search"></i></div><div><h3>Explore</h3><p>Browse categories and discover products that match your needs.</p></div></div>
+          <div class="step"><span class="step-number">02</span><div class="step-icon"><i data-lucide="mouse-pointer-click"></i></div><div><h3>Choose</h3><p>Select a product and send your order request in a few clicks.</p></div></div>
+          <div class="step"><span class="step-number">03</span><div class="step-icon"><i data-lucide="message-circle"></i></div><div><h3>Connect</h3><p>Our team will help you confirm availability and payment details.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="reviews">
+      <div class="review-panel">
+        <div><span class="eyebrow">THE ANWAR HUB EXPERIENCE</span><h2>Good service starts<br>with <span>trust.</span></h2><p>We believe digital shopping should feel clear, helpful, and straightforward.</p></div>
+        <div class="review-points"><div><i data-lucide="badge-check"></i><span><b>Clear communication</b><small>Know what you're ordering.</small></span></div><div><i data-lucide="headset"></i><span><b>Helpful support</b><small>Get assistance when you need it.</small></span></div><div><i data-lucide="lock-keyhole"></i><span><b>Order confirmation</b><small>Confirm details before payment.</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner"><div><span class="eyebrow eyebrow-light">READY WHEN YOU ARE</span><h2>Find your next digital<br>essential with ANWAR HUB.</h2><p>Have a question or need help choosing? Talk to our team.</p></div><a class="button button-white" href="#" id="contactCta">Chat with us <i data-lucide="message-circle"></i></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">A</span><span>ANWAR<span class="brand-accent">HUB</span></span></a><p>Your digital marketplace for discovering useful services, subscriptions, and tools.</p></div>
+      <div class="footer-column"><b>Explore</b><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Products</a></div>
+      <div class="footer-column"><b>Information</b><a href="#how-it-works">How it works</a><a href="#reviews">Why ANWAR HUB</a><a href="mailto:hello@anwarhub.com">Contact</a></div>
+      <div class="footer-column"><b>Get in touch</b><p>Questions about a product?</p><a class="footer-contact" href="#" id="footerContact"><i data-lucide="message-circle"></i> WhatsApp support</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> ANWAR HUB. All rights reserved.</span><span>Discover. Choose. Connect.</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
